@@ -1,0 +1,31 @@
+body { 
+  margin: 0; 
+  background-size: cover;
+  background-image: url(poly2.jpg) ;
+  overflow-x: hidden ;
+  padding: 20px;
+  
+}
+
+#info {
+  height: 50px;
+  width: 100%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#info p {
+  font-size: 30px;
+  color: rgb(196, 48, 222);
+  margin: 0;
+  
+}
+
+.dad{
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    gap: 20px;
+}
