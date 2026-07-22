@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 
 const scene = new THREE.Scene();
-const camera = new THREE.PerspectiveCamera( 75, 300 / 300, 0.1, 1000 );
+const camera = new THREE.PerspectiveCamera( 75, 200 / 200, 0.1, 1000 );
 
 const container1 = document.getElementById('div1');
 
