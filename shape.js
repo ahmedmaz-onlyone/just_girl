@@ -6,7 +6,7 @@ const camera = new THREE.PerspectiveCamera( 75, 300 / 300, 0.1, 1000 );
 const container1 = document.getElementById('div1');
 
 const renderer = new THREE.WebGLRenderer({alpha:true});
-renderer.setSize(450, 450); 
+renderer.setSize(300, 300); 
 container1.appendChild(renderer.domElement); 
 
 camera.updateProjectionMatrix();
@@ -40,7 +40,7 @@ const camera2 = new THREE.PerspectiveCamera( 75, 200 / 200, 0.1, 1000 );
 const container2 = document.getElementById('div2');
 
 const renderer2 = new THREE.WebGLRenderer({alpha:true});
-renderer2.setSize( 550, 550 );
+renderer2.setSize( 500, 500 );
 container2.appendChild(renderer2.domElement); 
 
 const textureLoader2 = new THREE.TextureLoader();
@@ -72,7 +72,7 @@ const camera3 = new THREE.PerspectiveCamera( 75, 200 / 200, 0.1, 1000 );
 const container3 = document.getElementById('div3');
 
 const renderer3 = new THREE.WebGLRenderer({alpha:true});
-renderer3.setSize( 550, 550 );
+renderer3.setSize( 500, 500 );
 container3.appendChild(renderer3.domElement); 
 
 const textureLoader3 = new THREE.TextureLoader();
@@ -104,7 +104,7 @@ const camera4 = new THREE.PerspectiveCamera( 75, 200 / 200, 0.1, 1000 );
 const container4 = document.getElementById('div4');
 
 const renderer4 = new THREE.WebGLRenderer({alpha:true});
-renderer4.setSize( 450, 450 );
+renderer4.setSize( 300, 300 );
 container4.appendChild(renderer4.domElement); 
 
 const textureLoader4 = new THREE.TextureLoader();
